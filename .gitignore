@@ -86,20 +86,9 @@ e
 n
 
 # these are 'tmp' files in development
-oa
-ob
-oc
-od
-oe
-of
-og
-oh
-oi
-oo
-o1
-o2
-o3
-o4
+o[a-z]
+o[0-9]
+o[0-9][a-z]	
 ooo
 
 # more 'tmp' files in development
