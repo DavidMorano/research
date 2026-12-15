@@ -6,7 +6,8 @@
 #BUILDTYPE=deliver
 
 
-export REPOROOT=$( reporoot )
+: ${REPOROOT:=$( reporoot )}
+export REPOROOT
 #export REPOROOT=${HOME}/github/system
 #export REPOROOT=${HOME}/github/other
 #export REPOROOT=${HOME}/github/test
