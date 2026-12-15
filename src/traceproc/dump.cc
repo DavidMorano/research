@@ -20,21 +20,23 @@
 
 /*******************************************************************************
 
+  	Description:
 	This subroutine reads the input trace and writes a text
 	representation of the trace data to the output.  Only elements
 	that have been specified at invocation to be output will be
 	processed and output.
 
-
 *******************************************************************************/
 
-
 #include	<envstandards.h>	/* ordered first to configure */
-
-#include	<sys/types.h>
-
-#include	<usystem.h>
-#include	<localmisc.h>
+#include	<sys/types.h>		/* POSIX® */
+#include	<cstddef>		/* CSTD */
+#include	<cstdlib>		/* CSTD */
+#include	<clanguage.h>		/* LIBU */
+#include	<usysbase.h>		/* LIBU */
+#include	<usyscalls.h>		/* LIBU */
+#include	<uclibsubs.h>		/* LIBUC */
+#include	<localmisc.h>		/* LIBU */
 
 #include	"config.h"
 #include	"defs.h"
@@ -45,7 +47,7 @@
 #include	"lmipsregs.h"
 
 #include	"tracedata.h"
-#include	"proginfo.h"
+#include	"proginfo.hh"
 
 
 /* local defines */
