@@ -20,21 +20,21 @@
 
 /*******************************************************************************
 
+  	Description:
 	This subroutine copies a trace.  It can also apply a filtering
 	process during the copy so that instructions belonging to
 	specified subroutines can be eliminated from the new trace
 	(created by the copy).
 
-
 *******************************************************************************/
 
-
 #include	<envstandards.h>	/* ordered first to configure */
-
 #include	<sys/types.h>
-
-#include	<usystem.h>
-#include	<localmisc.h>
+#include	<clanguage.h>		/* LIBU */
+#include	<usysbase.h>		/* LIBU */
+#include	<usyscalls.h>		/* LIBU */
+#include	<uclibsubs.h>		/* LIBUC */
+#include	<localmisc.h>		/* LIBU */
 
 #include	"config.h"
 #include	"defs.h"
@@ -45,7 +45,7 @@
 
 #include	"tracedata.h"
 #include	"filtercalls.h"
-#include	"proginfo.h"
+#include	"proginfo.hh"
 
 
 /* local defines */
